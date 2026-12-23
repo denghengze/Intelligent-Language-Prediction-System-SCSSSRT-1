@@ -1,0 +1,21 @@
+{
+  "vocab_size": 6000,
+  "requested": 6000,
+  "chars_total": 612683668,
+  "chars_distinct": 8975,
+  "coverage": 0.999944,
+  "unk_ratio": 5.6e-05,
+  "vocab_sha1": "7999f55fb434539b3bbf4aabf4602a0a9cbe586d",
+  "top10": [
+    "，",
+    "的",
+    "。",
+    "\n",
+    "一",
+    "是",
+    "了",
+    "不",
+    "这",
+    "在"
+  ]
+}
